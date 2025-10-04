@@ -1,0 +1,124 @@
+/* body {
+  font-family: Arial;
+}
+
+#mainImg {
+  width: 35%;
+}
+
+.box {
+  border: 0.25px solid black;
+  background-color: lightgray;
+  width: 200px;
+  padding: 1rem;
+}
+
+.boxLink {
+  text-decoration: none;
+}
+
+.oldImg {
+  height: 200px;
+  width: 200px;
+  margin-right: 1rem;
+}
+
+#description {
+  background-color: antiquewhite;
+} */
+
+/* .red {
+  color: red;
+}
+
+.blue {
+  color: blue;
+}
+
+.box {
+  border: 1px solid black;
+  background-color: pink;
+} */
+
+/* .spider {
+  background: linear-gradient(145deg, #ff0000, #2600ff);
+}
+
+.spider-web {
+  text-decoration: underline wavy rgba(255, 255, 255, 0.5);
+}
+
+.spider-background {
+  background: linear-gradient(145deg, #ff0000, #2600ff);
+} */
+
+#body {
+  background-color: #000000;
+  text-align: center;
+}
+
+#title {
+  color: #ff0000;
+}
+
+.btn {
+  color: red;
+  background-color: black;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  border: 1px solid red;
+  cursor: pointer;
+}
+
+#subtitle {
+  color: white;
+}
+
+#rules {
+  color: white;
+}
+
+div {
+  color: white;
+
+  height: 100px;
+  border: 1px solid red;
+}
+
+#generatedColor {
+  color: white;
+  font-size: 2rem;
+  margin: 1rem 0;
+}
+
+#endMessage {
+  color: white;
+  font-size: 2rem;
+  margin: 1rem 0;
+}
+
+#generateColorBtn {
+  color: red;
+  background-color: black;
+  font-size: 1.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  border: 1px solid red;
+  cursor: pointer;
+}
+
+.box {
+  height: 75px;
+  width: 151px;
+  margin: 0 auto;
+  border: 1px solid red;
+}
+
+#clickMeBtn {
+  color: rgb(0, 0, 0);
+  background-color: black;
+
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  border: 1px solid rgb(0, 0, 0);
+}
